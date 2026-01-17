@@ -1,0 +1,5 @@
+{
+  "name": "VatcLogAnalyst2",
+  "description": "A high-performance offline data analysis tool for visualizing train telemetry, specifically designed for technical event analysis, speed profiling, and fault detection.",
+  "requestFramePermissions": []
+}
