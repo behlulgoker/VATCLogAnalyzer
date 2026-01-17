@@ -1,7 +1,7 @@
 {
-  "name": "vatc-log-analyst",
-  "productName": "VatcLogAnalyst",
-  "version": "1.3.2",
+  "name": "vatcloganalyzer",
+  "productName": "VATCLogAnalyzer",
+  "version": "1.3.3",
   "description": "Offline Train Telemetry Analysis Tool",
   "main": "dist-electron/main.js",
   "scripts": {
@@ -18,11 +18,11 @@
     "visualization",
     "electron"
   ],
-  "author": "Vatc Systems",
+  "author": "behlulgoker",
   "license": "MIT",
   "build": {
-    "appId": "com.vatcsystems.vatcloganalyst",
-    "productName": "VatcLogAnalyst",
+    "appId": "com.behlulgoker.vatcloganalyzer",
+    "productName": "VATCLogAnalyzer",
     "directories": {
       "output": "release"
     },
